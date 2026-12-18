@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARLOOM — Weave the Night</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud">
+    <div class="brand">✦ STARLOOM</div>
+    <div class="score you"><span class="who">YOU</span><span id="score-you" class="num">0</span><span id="stars-you" class="stars"></span></div>
+    <div id="turn-banner">Your weave</div>
+    <div class="score nox"><span id="stars-nox" class="stars"></span><span id="score-nox" class="num">0</span><span class="who">NOX</span></div>
+    <div class="hud-btns">
+      <button id="btn-restart" title="Restart (R)">↻</button>
+      <button id="btn-mute" title="Mute (M)">♪</button>
+    </div>
+  </header>
+
+  <aside id="panel-left">
+    <h2>How to weave</h2>
+    <ol>
+      <li>Pick a card from your hand <b>(1–5)</b>.</li>
+      <li>Place it on a glowing cell <b>next to your stars</b>.</li>
+      <li>Same-suit neighbours pay <b>+2</b> each.</li>
+      <li>A card <b>3+ stronger</b> flips rival stars beside it to gold.</li>
+    </ol>
+    <div id="legend"></div>
+    <p class="fine">18 cells · 9 weaves each · highest score when the sky is full.</p>
+  </aside>
+
+  <main id="table">
+    <div class="hand-row rival">
+      <div class="hand-label">NOX'S HAND <span id="tell"></span></div>
+      <div id="hand-nox" class="hand small"></div>
+    </div>
+    <div id="board"></div>
+    <div class="hand-row player">
+      <div id="hand-you" class="hand"></div>
+      <div class="hand-label">YOUR HAND — click a card, then a glowing cell · arrows + Enter work too</div>
+    </div>
+  </main>
+
+  <aside id="panel-right">
+    <h2>The loom says</h2>
+    <div id="log"></div>
+    <div id="preview"></div>
+  </aside>
+
+  <div id="overlay"></div>
+  <div id="floaters"></div>
+</div>
+<script src="src/cards.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
